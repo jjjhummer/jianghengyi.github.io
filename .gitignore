@@ -1,0 +1,20 @@
+# Raw materials (not needed for website)
+附件1-科研竞赛材料.docx
+附件1-科研竞赛材料.pdf
+个人网页所需要的材料/
+
+# Old file locations (moved to assets/)
+数学建模作品合集/
+软著/
+证件照.jpg
+
+# System files
+.DS_Store
+Thumbs.db
+标志.lnk
+
+# Large files (exceeds 100MB limit)
+assets/notes/油层物理-导出分享.pdf
+
+# Git LFS
+.gitattributes
